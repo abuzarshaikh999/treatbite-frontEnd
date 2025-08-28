@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-lato: 'Lato', sans-serif; 
+  --font-playwrite: 'Playwrite Australia NSW', cursive;
+} 
+
+
+
